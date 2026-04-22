@@ -1,1 +1,21 @@
+# Python
 venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ML models (large binaries)
+*.pth
+*.joblib
+*.pt
+
+# Local dev / backups
+backup/
+.vscode/
+.idea/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
