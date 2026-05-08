@@ -1,4 +1,4 @@
-# 🐍 Snake DQN
+# Snake DQN
 
 A Deep Q-Network agent trained from scratch to play Snake. Built as a foundation for exploring reinforcement learning before scaling to more complex environments.
 
